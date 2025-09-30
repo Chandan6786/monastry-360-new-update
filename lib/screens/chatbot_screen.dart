@@ -41,7 +41,7 @@ class _ChatbotScreenState extends State<ChatbotScreen> {
     for (var monastery in monasteries) {
       if (message.toLowerCase().contains(monastery.name.toLowerCase())) {
         response =
-            "${monastery.name}: Located at ${monastery.location}. Established in ${monastery.establishmentYear}, it is famous for ${monastery.significance}.";
+            "${monastery.name}: ${monastery.description} It is famous for ${monastery.significance}.";
         break;
       }
     }

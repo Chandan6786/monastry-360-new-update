@@ -17,6 +17,12 @@ class MonasteryListScreen extends StatelessWidget {
         ),
         actions: [
           IconButton(
+            icon: const Icon(Icons.archive),
+            onPressed: () {
+              Navigator.pushNamed(context, '/digital_archive');
+            },
+          ),
+          IconButton(
             icon: const Icon(Icons.brightness_6),
             onPressed: () {
               Provider.of<ThemeProvider>(context, listen: false).toggleTheme();
@@ -93,7 +99,7 @@ class MonasteryListScreen extends StatelessWidget {
                           const Icon(Icons.location_on, color: Colors.white70, size: 16),
                           const SizedBox(width: 4),
                           Text(
-                            monastery.location,
+                            '${monastery.location.latitude}, ${monastery.location.longitude}',
                             style: Theme.of(context)
                                 .textTheme
                                 .bodyMedium

@@ -76,7 +76,7 @@ class MonasteryDetailScreen extends StatelessWidget {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      monastery.location,
+                      '${monastery.location.latitude}, ${monastery.location.longitude}',
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(fontSize: 18, color: Theme.of(context).colorScheme.secondary),
                     ),
                     const SizedBox(height: 24),
@@ -104,7 +104,7 @@ class MonasteryDetailScreen extends StatelessWidget {
                     _buildSectionTitle(context, 'About This Place'),
                     const SizedBox(height: 16),
                     Text(
-                      'Nestled in the breathtaking landscapes of Sikkim, this monastery is a sanctuary of peace and spiritual energy. Its traditional architecture, adorned with intricate murals and vibrant prayer flags, tells a story of ancient wisdom and enduring faith. Visitors are welcomed by the serene chants of monks and the crisp mountain air, making it a perfect retreat for contemplation and discovery.',
+                      monastery.description,
                       style: Theme.of(context).textTheme.bodyMedium,
                     ),
                     const SizedBox(height: 24),
