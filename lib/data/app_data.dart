@@ -1,6 +1,7 @@
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import '../models/manuscript_model.dart';
 import '../models/monastery_model.dart';
+import '../models/document_model.dart';
 
 class AppData {
   static final List<Monastery> monasteries = [
@@ -56,37 +57,76 @@ class AppData {
       id: 'm1',
       title: 'Ancient Buddhist Texts',
       description: 'A collection of ancient Buddhist texts, including the Kangyur and Tengyur, which are the teachings of the Buddha and their commentaries.',
-      imageAsset: 'assets/images/manuscript1.jpg',
+      imageAsset: 'assets/images/monastery1.png',
     ),
     Manuscript(
       id: 'm2',
       title: 'The Life of Padmasambhava',
       description: 'A biographical manuscript detailing the life and teachings of Padmasambhava, the founder of Tibetan Buddhism.',
-      imageAsset: 'assets/images/manuscript2.jpg',
+      imageAsset: 'assets/images/monastery2.png',
     ),
     Manuscript(
       id: 'm3',
       title: 'The History of Sikkim',
       description: 'A historical document chronicling the history of Sikkim, from its origins to the present day.',
-      imageAsset: 'assets/images/manuscript3.jpg',
+      imageAsset: 'assets/images/monastery3.png',
     ),
     Manuscript(
       id: 'm4',
       title: 'The Rituals of the Nyingma School',
       description: 'A manuscript detailing the rituals and practices of the Nyingma school of Tibetan Buddhism.',
-      imageAsset: 'assets/images/manuscript1.jpg',
+      imageAsset: 'assets/images/monastery_hero.png',
     ),
     Manuscript(
       id: 'm5',
       title: 'The Legend of Pang Lhabsol',
       description: 'A manuscript recounting the legend of Pang Lhabsol, the festival that celebrates the consecration of Mount Khangchendzonga as the guardian deity of Sikkim.',
-      imageAsset: 'assets/images/manuscript2.jpg',
+      imageAsset: 'assets/images/monastery1.png',
     ),
     Manuscript(
       id: 'm6',
       title: 'Additional Rumtek Texts',
       description: 'Another set of important texts from the Rumtek Monastery.',
-      imageAsset: 'assets/images/manuscript3.jpg',
+      imageAsset: 'assets/images/monastery2.png',
+    ),
+  ];
+
+  static final List<Document> documents = [
+    Document(
+      id: 'd1',
+      title: 'Ancient Buddhist Texts',
+      description: 'A collection of ancient Buddhist texts, including the Kangyur and Tengyur, which are the teachings of the Buddha and their commentaries.',
+      imageAsset: 'assets/images/monastery1.png',
+    ),
+    Document(
+      id: 'd2',
+      title: 'The Life of Padmasambhava',
+      description: 'A biographical document detailing the life and teachings of Padmasambhava, the founder of Tibetan Buddhism.',
+      imageAsset: 'assets/images/monastery2.png',
+    ),
+    Document(
+      id: 'd3',
+      title: 'The History of Sikkim',
+      description: 'A historical document chronicling the history of Sikkim, from its origins to the present day.',
+      imageAsset: 'assets/images/monastery3.png',
+    ),
+    Document(
+      id: 'd4',
+      title: 'The Rituals of the Nyingma School',
+      description: 'A document detailing the rituals and practices of the Nyingma school of Tibetan Buddhism.',
+      imageAsset: 'assets/images/monastery_hero.png',
+    ),
+    Document(
+      id: 'd5',
+      title: 'The Legend of Pang Lhabsol',
+      description: 'A document recounting the legend of Pang Lhabsol, the festival that celebrates the consecration of Mount Khangchendzonga as the guardian deity of Sikkim.',
+      imageAsset: 'assets/images/monastery1.png',
+    ),
+    Document(
+      id: 'd6',
+      title: 'Additional Rumtek Texts',
+      description: 'Another set of important texts from the Rumtek Monastery.',
+      imageAsset: 'assets/images/monastery2.png',
     ),
   ];
 }

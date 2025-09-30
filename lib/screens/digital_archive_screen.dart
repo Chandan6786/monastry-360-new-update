@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:fluttertoast/fluttertoast.dart';
-import '../data/manuscript_data.dart';
+import '../data/app_data.dart';
+import '../widgets/document_card.dart';
+import '../widgets/manuscript_card.dart';
 
 class DigitalArchiveScreen extends StatelessWidget {
   const DigitalArchiveScreen({super.key});
@@ -43,27 +45,17 @@ class DigitalArchiveScreen extends StatelessWidget {
     return ListView.builder(
       itemCount: AppData.manuscripts.length,
       itemBuilder: (context, index) {
-        final manuscript = AppData.manuscripts[index];
-        return Card(
-          margin: const EdgeInsets.all(8.0),
-          child: ListTile(
-            leading: Image.asset(
-              manuscript.imageAsset,
-              width: 50,
-              height: 50,
-              fit: BoxFit.cover,
-            ),
-            title: Text(manuscript.title),
-            subtitle: Text(manuscript.description),
-          ),
-        );
+        return ManuscriptCard(manuscript: AppData.manuscripts[index]);
       },
     );
   }
 
   Widget _buildDocumentsTab(BuildContext context) {
-    return const Center(
-      child: Text('Documents will be displayed here.'),
+    return ListView.builder(
+      itemCount: AppData.documents.length,
+      itemBuilder: (context, index) {
+        return DocumentCard(document: AppData.documents[index]);
+      },
     );
   }
 }
